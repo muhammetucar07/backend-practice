@@ -1,0 +1,6 @@
+# math_utils/addition.py
+def add(a, b):
+    return a + b
+
+def multiply(a, b):
+    return a * b

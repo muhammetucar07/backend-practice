@@ -1,0 +1,24 @@
+
+backend-practice/
+│
+├── django_app/           # Django öğrenme uygulamaları
+│   ├── myproject/
+│   └── apps/
+│
+├── flask_app/            # Flask veya başka küçük backend framework deneyleri
+│
+├── nodejs_app/           # Node.js / Express uygulamaları
+│
+├── exercises/            # Temel backend konuları için mini scriptler
+│   ├── database/         # SQL veya ORM egzersizleri
+│   ├── auth/             # Kullanıcı login/register örnekleri
+│   └── api/              # Basit API mantığı egzersizleri
+│
+├── requirements.txt      # Python paketleri
+├── package.json          # Node.js paketleri
+└── README.md
+
+
+
+python -m venv venv
+.\venv\Scripts\activate

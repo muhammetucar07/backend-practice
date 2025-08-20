@@ -1,0 +1,8 @@
+week1/
+ ├── day1_python_basics.py
+ ├── day2_modules_venv.py
+ ├── day3_sqlalchemy_orm.py
+ ├── day4_http_requests.py
+ ├── day5_simple_http_server.py
+ ├── day6_orm_with_http.py
+ └── day7_user_api_project.py
