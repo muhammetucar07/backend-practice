@@ -1,0 +1,24 @@
+💡 Not: Django’da kodlar genellikle manage.py üzerinden çalışır,
+o yüzden bu dosyaları direkt .py olarak çalıştırmak yerine proje içinde ilgili dosyalara ekleyeceğiz.
+
+
+
+day3_django_orm.py
+
+    python manage.py makemigrations
+    python manage.py migrate
+    python manage.py shell
+
+
+    python manage.py makemigrations da --> settings.py dosyanda INSTALLED_APPS listesine blog (veya uygulamanın adı neyse) ekli olmalı:
+
+    blog içinde model post
+    python manage.py shell
+    from blog.models import Post
+    Post.objects.create(title="İlk Post", content="Merhaba Django")
+    Post.objects.all()
+
+
+
+day4_admin_panel.py
+    python manage.py createsuperuser
